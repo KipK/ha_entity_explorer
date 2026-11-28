@@ -1,1 +1,7 @@
 .venv
+
+# Short-term agent memory (local task folders)
+.agents/local/
+__pycache__/
+*.py[cod]
+.claude/settings.local.json
